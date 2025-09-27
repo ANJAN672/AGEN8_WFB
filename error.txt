@@ -1,0 +1,135 @@
+PS C:\Users\ANJAN27_new\OneDrive\Desktop\AGEN8> npm run lint      
+
+> agen8@0.0.0 lint
+> eslint .
+
+
+C:\Users\ANJAN27_new\OneDrive\Desktop\AGEN8\src\components\Topbar.tsx
+  114:29  error  Unexpected any. Specify a different type               @typescript-eslint/no-explicit-any
+  135:15  error  'hasStarter' is never reassigned. Use 'const' instead  prefer-const
+  160:19  error  Unexpected any. Specify a different type               @typescript-eslint/no-explicit-any
+
+C:\Users\ANJAN27_new\OneDrive\Desktop\AGEN8\src\components\WorkflowBuilder.tsx
+  325:34  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  345:36  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  347:17  error  Empty block statement                     no-empty
+  433:34  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\ANJAN27_new\OneDrive\Desktop\AGEN8\src\components\forms\DynamicForm.tsx
+  118:6  warning  React Hook useCallback has missing dependencies: 'evaluateCondition' and 'renderFieldInput'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\ANJAN27_new\OneDrive\Desktop\AGEN8\src\components\nodes\VirtualizedFieldList.tsx
+  56:29  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\ANJAN27_new\OneDrive\Desktop\AGEN8\src\components\nodes\WorkflowNode.tsx
+  183:29  error    Unexpected any. Specify a different type                                                                                    
+                 @typescript-eslint/no-explicit-any
+  200:6   warning  React Hook useCallback has missing dependencies: 'type' and 'updateFieldValueImmediate'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\ANJAN27_new\OneDrive\Desktop\AGEN8\src\components\realtime\SlackChannelAutoLoader.tsx
+   66:37  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  112:35  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\ANJAN27_new\OneDrive\Desktop\AGEN8\src\components\test\GmailTest.tsx
+   22:40  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  136:40  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  146:40  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  152:39  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  153:43  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\ANJAN27_new\OneDrive\Desktop\AGEN8\src\components\ui\GmailAuthButton.tsx
+   46:11  error  'currentClientId' is never reassigned. Use 'const' instead      prefer-const
+   47:11  error  'currentClientSecret' is never reassigned. Use 'const' instead  prefer-const
+   90:76  error  Unexpected any. Specify a different type                        @typescript-eslint/no-explicit-any
+   91:92  error  Unexpected any. Specify a different type                        @typescript-eslint/no-explicit-any
+  110:9   error  'currentClientId' is never reassigned. Use 'const' instead      prefer-const
+  111:9   error  'currentClientSecret' is never reassigned. Use 'const' instead  prefer-const
+
+C:\Users\ANJAN27_new\OneDrive\Desktop\AGEN8\src\hooks\useOptimizedFieldValue.ts
+  72:6  warning  React Hook useCallback has an unnecessary dependency: 'nodeId'. Either exclude it or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\ANJAN27_new\OneDrive\Desktop\AGEN8\src\hooks\useStableValue.ts
+  32:58  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\ANJAN27_new\OneDrive\Desktop\AGEN8\src\lib\blocks\agent.ts
+  289:15  error  Empty block statement  no-empty
+
+C:\Users\ANJAN27_new\OneDrive\Desktop\AGEN8\src\lib\blocks\integrations\index.ts
+   132:41  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+   132:68  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+   132:98  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+   281:46  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+   288:35  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+   290:56  error  Empty block statement                         no-empty
+   296:22  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+   303:47  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+   303:86  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+   315:31  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+   316:34  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+   320:50  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+   320:75  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+   324:31  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+   329:50  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+   329:75  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+   331:46  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+   334:15  error  Empty block statement                         no-empty
+   344:15  error  Empty block statement                         no-empty
+   622:29  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+   824:38  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+   966:93  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  1062:95  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  1097:96  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  1110:55  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2124:44  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2148:65  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2180:38  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2302:7   error  Unexpected lexical declaration in case block  no-case-declarations
+  2325:7   error  Unexpected lexical declaration in case block  no-case-declarations
+  2366:7   error  Unexpected lexical declaration in case block  no-case-declarations
+  2407:7   error  Unexpected lexical declaration in case block  no-case-declarations
+  2436:43  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2578:23  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2618:9   error  Unexpected lexical declaration in case block  no-case-declarations
+  2645:19  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2652:38  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2652:85  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2679:18  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2773:39  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2773:86  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2801:49  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2813:39  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2813:86  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2856:45  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2869:41  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2869:72  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2902:40  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2902:54  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2931:61  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2962:32  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2962:40  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2972:65  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2973:69  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2979:50  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+  2983:19  error  Unexpected any. Specify a different type      @typescript-eslint/no-explicit-any
+
+C:\Users\ANJAN27_new\OneDrive\Desktop\AGEN8\src\lib\services\copilot.ts
+   557:9   error  'currentStep' is never reassigned. Use 'const' instead  prefer-const
+   691:11  error  'plan' is never reassigned. Use 'const' instead         prefer-const
+  1030:44  error  Unexpected any. Specify a different type                @typescript-eslint/no-explicit-any
+  1036:21  error  Unexpected any. Specify a different type                @typescript-eslint/no-explicit-any
+  1042:35  error  Unexpected any. Specify a different type                @typescript-eslint/no-explicit-any
+  1089:67  error  Unexpected any. Specify a different type                @typescript-eslint/no-explicit-any
+  1109:42  error  Unexpected any. Specify a different type                @typescript-eslint/no-explicit-any
+
+C:\Users\ANJAN27_new\OneDrive\Desktop\AGEN8\src\lib\services\gmailApi.ts
+  46:24  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  51:27  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\ANJAN27_new\OneDrive\Desktop\AGEN8\src\lib\store.ts
+  534:35  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  541:19  error  Empty block statement                    no-empty
+
+✖ 94 problems (91 errors, 3 warnings)
+  7 errors and 0 warnings potentially fixable with the `--fix` option.
+
+PS C:\Users\ANJAN27_new\OneDrive\Desktop\AGEN8> 
